@@ -39,6 +39,7 @@
 ||d1dsmzt7p0k2o8.cloudfront.net^
 ||d1k44gymace6is.cloudfront.net^
 ||d1uge9fya48pu3.cloudfront.net^
+||d1ugiog4folx3c.cloudfront.net^
 ||dgs.talia.telkomsel.com^
 ||ec-api.akulaku.com^
 ||fcm23.prod.eacn.ea.com^
@@ -98,6 +99,8 @@
 ||www.charm.co.id^
 
 # from cdn
+# incapdns.net # whitelist 
+# sgp1.digitaloceanspaces.com # whitelist
 ||a1211.dscr.akamai.net^
 ||a1570.dscb.akamai.net^
 ||cdn.datatables.net^
@@ -109,11 +112,9 @@
 ||i.scdn.co^
 ||images.ctfassets.net^
 ||img.freepik.com^
-||incapdns.net^
 ||postimg.cc^
 ||s3-r-w.ap-southeast-1.amazonaws.com^
 ||s3.us-east-1.amazonaws.com^
-||sgp1.digitaloceanspaces.com^
 ||static.vecteezy.com^
 
 # trusted pages.dev

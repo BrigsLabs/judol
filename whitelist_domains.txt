@@ -39,6 +39,7 @@ connect.detik.com
 d1dsmzt7p0k2o8.cloudfront.net
 d1k44gymace6is.cloudfront.net
 d1uge9fya48pu3.cloudfront.net
+d1ugiog4folx3c.cloudfront.net
 dgs.talia.telkomsel.com
 ec-api.akulaku.com
 fcm23.prod.eacn.ea.com
@@ -98,6 +99,8 @@ www.cgv.id
 www.charm.co.id
 
 # from cdn
+# incapdns.net # whitelist 
+# sgp1.digitaloceanspaces.com # whitelist
 a1211.dscr.akamai.net # whitelist 
 a1570.dscb.akamai.net # imagizer.imageshack.com
 cdn.datatables.net # whitelist
@@ -109,11 +112,9 @@ i.pinimg.com # whitelist
 i.scdn.co # whitelist
 images.ctfassets.net # whitelist
 img.freepik.com # whitelist
-incapdns.net # whitelist 
 postimg.cc
 s3-r-w.ap-southeast-1.amazonaws.com # whitelist
 s3.us-east-1.amazonaws.com # whitelist
-sgp1.digitaloceanspaces.com # whitelist
 static.vecteezy.com # whitelist
 
 # trusted pages.dev
@@ -874,6 +875,7 @@ privacy-test-pages.site
 saily.site
 shopapps.site
 silvatica.site
+sinux.site
 srht.site
 toast.site
 tst.site
@@ -956,6 +958,7 @@ affinity.studio
 ai.studio
 firebase.studio
 flourish.studio
+inart.studio
 starapps.studio
 tivio.studio
 woodsea.studio

@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/cdn_support.md5
 # Syntax: Adguard Domains (including possible subdomains)
-# Number of entries: 3979
+# Number of entries: 3976
 # CDNs supporting site (may contains false positive)
 #
 #
@@ -316,7 +316,6 @@
 ||d1j3dnvd81uy9o.cloudfront.net^
 ||d1mxxk684qj8r3.cloudfront.net^
 ||d1r7v8bs1sf4js.cloudfront.net^
-||d1tcqh4bio8cty.cloudfront.net^
 ||d1ypugea1ik1hy.cloudfront.net^
 ||d1zjar5ju5ryim.cloudfront.net^
 ||d24m60q82dzu8y.cloudfront.net^
@@ -955,8 +954,6 @@
 ||record.hodl.partners^
 ||regalez-vous.farm^
 ||renaimall.com^
-||res-odx.op-mobile.opera.com^
-||res-odx.op-mobile.opera.com.cdn.cloudflare.net^
 ||resistancemanual.org^
 ||ress.sgp1.cdn.digitaloceanspaces.com^
 ||revistamqr.com^
