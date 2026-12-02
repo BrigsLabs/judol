@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/judol_domains_wildcard.md5
 # Syntax: Wilcard Domains without Sub Domain & Most Abused TLD List
-# Number of entries: 2047
+# Number of entries: 2048
 # 
 #
 # e28* # too many false positive
@@ -771,6 +771,7 @@
 *makmur[0-9]*
 *malang4d*
 *maluku4d*
+*malukutoto*
 *mamabet*
 *mamakslot*
 *mambawin*

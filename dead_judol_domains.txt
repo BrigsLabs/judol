@@ -2,7 +2,6 @@
 # Homepage: https://github.com/BrigsLabs/judol
 # Issues: https://github.com/BrigsLabs/judol/issues
 # Expires: forever or have been block from top domain
-
 # Syntax: Sub Domains
 # Number of entries: 0
 #
@@ -268,6 +267,7 @@ alakadarnya.pages.dev
 alexisrift.pages.dev
 alexisvpn.pages.dev
 all-images-game.pages.dev
+alternatifloginmalukutoto.pages.dev
 alternativ-musimtogel-etactics-org.pages.dev
 americanlightworks.pages.dev
 americano-doubleshoot.pages.dev
@@ -316,6 +316,7 @@ arcanism.pages.dev
 arena-gendut188.pages.dev
 arya88slot.pages.dev
 ascenthealthclinic.pages.dev
+assets-788.pages.dev
 assets998.pages.dev
 assetsnatal.pages.dev
 astropinkofficial-gudangslot77.pages.dev
@@ -404,6 +405,7 @@ dewadora-rtp.pages.dev
 dewagacor138-kang.pages.dev
 dibiasakanluar2.pages.dev
 digitalinnovationhub.pages.dev
+diluar-nalar.pages.dev
 dinastiming-reborn.pages.dev
 dinos-baltimore.pages.dev
 disinianesong.pages.dev
@@ -554,6 +556,7 @@ livescorekristal777.pages.dev
 livescorem9win.pages.dev
 liveslot168-org.pages.dev
 login-kuningtoto.pages.dev
+login-situs-malukutoto.pages.dev
 login-togel900.pages.dev
 login-website-terpercaya-ini-boskuuu.pages.dev
 logingacoremperor33.pages.dev
@@ -626,6 +629,7 @@ nny-m-esdoc2.pages.dev
 nny-web01-danicholls.pages.dev
 nolasstudios.pages.dev
 nopfa-org.pages.dev
+noted-selalu.pages.dev
 numbersneverdie.pages.dev
 numpang-naikk-bang.pages.dev
 nusabet88kicau-home.pages.dev
@@ -868,6 +872,7 @@ timeticking.pages.dev
 togel-about-box-hill.pages.dev
 togel-togel.pages.dev
 togelhitam.pages.dev
+togelon-akses-amp.pages.dev
 top1toto-superkeren.pages.dev
 topanhokimantapterus.pages.dev
 tupaiwin11-trunorthlabs.pages.dev
@@ -1127,6 +1132,8 @@ apkapi-tgd.datasvc.site
 apkapi-tun.datasvc.site
 apkapi-yod.datasvc.site
 apkapi-dst.datasvc.site
+apkapi-s36.datasvc.site
+apkapi-br3.datasvc.site
 
 # from *.it.com
 11uu.it.com
@@ -1222,6 +1229,7 @@ gelastogelnyata.it.com
 goodgame.it.com
 gowinplus.it.com
 gresiktoto.it.com
+hblclck.it.com
 hi77.it.com
 hokiroom.totovip.it.com
 hongkongpools.it.com
@@ -1333,8 +1341,10 @@ pola7.bintang5toto-rtp.it.com
 prabujitu.it.com
 prdks.hss2132.it.com
 prediksiciputratoto.it.com
+prediksigacorpastitembus.it.com
 publichtml.it.com
 pucuk138.it.com
+rajabandot-ind.it.com
 rajacolok.it.com
 rajacovid.it.com
 rajajagolink.it.com
@@ -1594,6 +1604,8 @@ blog7.inatips.com
 promo1.inatips.com 
 buktijp1.inatips.com 
 rtp5.inatips.com
+blog18.inatips.com
+rtp6.inatips.com
 
 #from injavabet99j.online # subdom : 
 in.injavabet99j.online 
@@ -2244,6 +2256,7 @@ prediksi39.prediksi-raban31.lol
 prediksi42.prediksi-raban31.lol
 prediksi50.prediksi-raban31.lol
 prediksi51.prediksi-raban31.lol
+prediksi54.prediksi-raban31.lol
 
 #from rtp-raban34.lol # subdom : 
 rtp53.rtp-raban34.lol 
@@ -2366,6 +2379,7 @@ mvia88-bf140.web.app
 my-gun-f658d.web.app
 subur88-fd515.web.app
 superbandar-amp.web.app
+tg158-live.web.app
 tombol-daftar.web.app
 
 #from streamid.app # subdom :
@@ -2928,8 +2942,9 @@ happy1.ai88-rtpgacor.site
 
 #from csalexistogel.vip # subdom : 
 layanan22.csalexistogel.vip 
-layanan9.csalexistogel.vip 
 layanan24.csalexistogel.vip
+layanan26.csalexistogel.vip
+layanan9.csalexistogel.vip 
 
 #from turkiengine.com # subdom : 
 lbstatic.turkiengine.com 
@@ -3025,3 +3040,41 @@ football2.goaloo28.com
 live10.goaloo28.com 
 sports.goaloo28.com 
 tips5.goaloo28.com
+
+#from lcyc.site # subdom : 
+zqqlc.lcyc.site 
+pk369lc.lcyc.site 
+chat.lcyc.site 
+rj99lc.lcyc.site
+
+#from togelup788.life # subdom : 
+world.togelup788.life 
+industrial.togelup788.life 
+shoegaze.togelup788.life
+
+#from togelon788.com # subdom : 
+pasang.togelon788.com 
+goreng.togelon788.com 
+fajar.togelon788.com 
+tumis.togelon788.com
+
+#from promo-raban12.lol # subdom : 
+promo12.promo-raban12.lol 
+promo11.promo-raban12.lol 
+promo13.promo-raban12.lol
+
+#from ramalaninitogel.live # subdom : 
+8kmq5azji.ramalaninitogel.live 
+fqieb9tu3.ramalaninitogel.live 
+3d7d7na0x.ramalaninitogel.live
+bs400nv5l.ramalaninitogel.live
+
+#from prediksitoto12stars.pro # subdom : 
+94.prediksitoto12stars.pro 
+16.prediksitoto12stars.pro 
+99.prediksitoto12stars.pro
+
+#from buktijptoto12karya.info # subdom : 
+4.buktijptoto12karya.info 
+72.buktijptoto12karya.info 
+75.buktijptoto12karya.info

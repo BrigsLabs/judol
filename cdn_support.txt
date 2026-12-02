@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/cdn_support.md5
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 3976
+# Number of entries: 3988
 # CDNs supporting site (may contains false positive)
 #res-odx.op-mobile.opera.com
 #res-odx.op-mobile.opera.com.cdn.cloudflare.net
@@ -123,6 +123,7 @@ apk-block.s3.ap-northeast-1.amazonaws.com
 apk-depot.s3.ap-northeast-1.amazonaws.com
 apk-host.com
 apk-login-84719-default-rtdb.firebaseio.com
+apk-toto12.sgp1.cdn.digitaloceanspaces.com
 apk.e-droid.net
 apk.hi11office.com # apk
 apkapi-3in.bitely.xyz
@@ -390,7 +391,9 @@ dbb7b81tozwbs.cloudfront.net
 dbxmjjzl5pc1g.cloudfront.net
 dcdzg16lgrz6n.cloudfront.net
 dd8p0622bwh41.cloudfront.net
+default.star.fadatsai88.com.cdnweight.com
 demielpe.sgp1.digitaloceanspaces.com
+demigod-assets.sgp1.cdn.digitaloceanspaces.com
 deoct7xngj20p.cloudfront.net
 desaterbaik.com
 designku.io
@@ -572,6 +575,7 @@ idnsp.net # subdom : all subdom list in dead_judol_domains.txt
 idr-ong-huat.s-ed1.cloud.gcore.lu
 ifr.absolutepay.app
 ifr.ascentpay.net
+iframe-hjerdpe9ewg7g5d4.z01.azurefd.net
 iframe.archopay.com
 iframe.artadana.com
 iframe.oasisid.com
@@ -647,6 +651,8 @@ ios88app.com
 ip104.sgp1.cdn.digitaloceanspaces.com
 ip188baru.sgp1.cdn.digitaloceanspaces.com
 ip36.sgp1.cdn.digitaloceanspaces.com
+ipv4check.ksearchnet.com
+ipv6check.ksearchnet.com
 is3.cloudhost.id
 istana2000.nsp2d.com
 it-cg.group # all subdom list in dead_judol_domains.txt
@@ -710,6 +716,7 @@ license.gonative.io
 lido-white-label.firebaseio.com
 ligasumut.com # subdom : img.ligasumut.com source.ligasumut.com
 lilamericapdx.com # hacked web
+limited-mbz200-ext-prod.giphy.map.fastly.net
 lineicons.com
 linkapk.org
 linkgacor.sgp1.cdn.digitaloceanspaces.com
@@ -802,6 +809,7 @@ mpc2-prod-27-is5qnl632q-uk.a.run.app
 mplay-live-2-default-rtdb.firebaseio.com
 mplay-live-4-default-rtdb.firebaseio.com
 mplay-live-5-default-rtdb.firebaseio.com
+mr-z01.tm-azurefd.net
 ms.askcas23ssksd.co
 multi-chat.info # may create false positive
 mutami845.wordpress.com
@@ -844,6 +852,7 @@ onescreener.com # landing
 onix-live-2-default-rtdb.firebaseio.com
 onix-live-5-default-rtdb.firebaseio.com
 onokabeh.id # malicous backlink # probe scam
+orangbaik999.github.io
 orangejelly.info
 ota-svr.lopjprd62sxa.com
 ov-1d104299d2a447049cdc73700c9309f7.ecs.us-west-2.on.aws
@@ -1065,6 +1074,7 @@ spribe.co
 spribe.com
 srv1648-files.hstgr.io
 ssl.gg-global-cdn.com
+star.fadatsai88.com.cdngeo.com
 star.licimg.com.cdn2.mlycdn.com
 starkmaxwin.sgp1.cdn.digitaloceanspaces.com
 starlink4d.sgp1.cdn.digitaloceanspaces.com
@@ -1092,6 +1102,7 @@ staticjs.dev
 statis-images.s3.ap-southeast-1.amazonaws.com
 stg3mplay.web-sample.live
 storetn.in
+streamerhub.chatsaba.com
 studiointermedia.com
 style.mixlink.top
 stylesheet.site
@@ -1183,6 +1194,7 @@ vind.id
 vind.sgp1.cdn.digitaloceanspaces.com
 vipfloralandweddings.com # malicious backlink
 vipgroup69.com # C2
+visitor.service.ksearchnet.com
 vm.homeleasyn.com
 voss-helmet.info
 vpn-app.s3.ap-southeast-3.amazonaws.com

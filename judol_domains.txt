@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/judol_domains.md5
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 41319
+# Number of entries: 41453
 #
 #
 #
@@ -471,6 +471,7 @@
 2u888z.com
 2wheels.cc
 2wpuyb.sa.com
+3-6-9.guru
 3.panduanhptoto.info
 300.cn
 301laza.store
@@ -527,6 +528,7 @@
 360junkies.com
 365aud.co
 365banker.com
+365bbqrestaurant.com
 365bet.bio
 365bets.win
 365cuci.co
@@ -536,6 +538,7 @@
 365raja33.asia
 365slotrtp.info
 368connect.com
+369.xn--6frz82g # cloaking
 36kuwin.com
 37k8.com
 3830292.com # subdom : images.3830292.com
@@ -1321,6 +1324,7 @@
 88md5ab3.com # subdom : cul6fmyo.88md5ab3.com ltrv8evb.88md5ab3.com
 88okwin.com
 88omegabet.poker
+88pulsaapk5.com
 88pulsajp.com
 88rtp4.online
 88sbugroup.com
@@ -2866,8 +2870,10 @@ alexis-lantai-7.site
 alexis4d.nl
 alexis500.link # subdom : main16.alexis500.link
 alexisbarcelona.com
+alexisdenver.com
 alexisforce.com
 alexisgala.com
+alexisgroot.com # cloaking
 alexisgrow.com
 alexishot9.cam
 alexiskairoz.com
@@ -3067,6 +3073,7 @@ altlaskar.info
 altmugen.xyz
 altodna.xyz
 altofun.xyz
+altogel178.com
 altogelsur.online # scam cloaking
 altojp.info
 altojpan.xyz
@@ -3705,6 +3712,7 @@ apksktt.xyz
 apkslot.asia
 apkslotgacor.org
 apkslotsgg.us
+apkstorage.org
 apkstore.vip
 apkstore888.com # subdom : css.apkstore888.com
 apksule.site
@@ -3730,6 +3738,7 @@ aplikasibun.com
 aplikasisakau.com
 aplusextractions.com
 apollocarpetandupholstery.com
+apollondestroyer.org
 apolloplay88.biz
 apolloplay88.co
 apollosales.info
@@ -4373,6 +4382,7 @@ autismadvocatefoundation.com
 auto.ufaname.autos
 auto1max.site # cloaking
 auto301admin.top
+auto369.site
 auto77.me
 auto7slot12.info
 autobanter.co.uk
@@ -4587,6 +4597,7 @@ azy.cn.com
 b-dash.com
 b-pride.com
 b-r-c.ca
+b-s303.baby
 b-wiz.com
 b.cruelcoding.com
 b.prediksibolavipp.com
@@ -6839,6 +6850,7 @@ bruxellessono.com
 bryancountygaguide.com
 bs-258.com
 bs.wikibudaya.cc
+bs303.com # cloaking
 bs43--betwest.com
 bseb.io
 bsebti.com
@@ -7065,7 +7077,7 @@ buktijptanggatogel.me
 buktijptg88.store
 buktijptogel88.com
 buktijptomorobet.com
-buktijptoto12karya.info # subdom : 4.buktijptoto12karya.info 72.buktijptoto12karya.info
+buktijptoto12karya.info # all subdom list in dead_judol_domains.txt
 buktijptribuntogel.com
 buktijpusahatoto.lol
 buktijvpkpk.com
@@ -7080,6 +7092,7 @@ buktinyata-tototogel.com
 buktipastibayarharga12.com
 buktipastibayarharga8.com
 buktipaycola.lol
+buktipembayaranmaluku.art
 buktipetirjitu.com
 buktipjpshibatoto.lol
 buktirogtoto15.site
@@ -7156,6 +7169,7 @@ burlingtoncodeacademy.com
 burma-lottery.com
 burma-pools4d.com
 burntorangesevents.com
+bursa303login.com
 bursbasvuru.site
 buruan-daftar.com
 burungterbang78293.com
@@ -7528,7 +7542,7 @@ carignitions.com
 cariharta138.com
 cariheroslot.com
 carihks.com # subdom : app.carihks.com
-cariinitogel.vip
+cariinitogel.vip # subdom : qhbkuzdl2.cariinitogel.vip
 carijakartaslot88.com
 carikami.vip # scam
 carikan.id
@@ -7996,6 +8010,7 @@ chatcici4d.com
 chateau-durtal.com
 chateauclosluce.com
 chateaurousseau.farmstand46.com
+chatgacor.net
 chatpoker88.org
 chatsaja.net
 chatvirt.com
@@ -11442,6 +11457,7 @@ dx.mn7nnl.com
 dyd.us.com
 dyktighandverker.no
 dynameo7.za.com
+dynamicdanceacademyinc.com
 dynamiclivingradio.com
 dynasty4dtotoax.com
 dynasty4dtotogc.com
@@ -13377,6 +13393,7 @@ gaking79.pw
 gala.hrone.lu
 gala789-th.com
 galabet-gir.vip
+galactictick.com
 galaksinews.com
 galama.site
 galan4deverton.xyz
@@ -13560,6 +13577,7 @@ gangsterzz.io
 ganoderma.com.co
 gantengxsega.icu
 gaoul.com
+gapai.link # cloaking
 gara-bot.onhercules.app
 garamcina.com # cloacking
 garamcina.com # cloaking
@@ -13614,6 +13632,7 @@ garyebbs.net
 gas-lisa.xyz # cloaking
 gas-online.xyz # cloaking
 gas-rtpharum4d10.store
+gas-terus.site
 gas.bldto.world
 gasbarbarslot.site
 gasbet888.vip
@@ -14347,6 +14366,7 @@ gofldj.com
 gogapk.xyz
 gogelpro.cyou
 gogelpro.quest
+gogikoreanbbq998.com
 gogo-mega.com
 gogo.ac
 gogomeriah.com
@@ -14445,6 +14465,7 @@ googleid.fyi # cloacking
 googlemads.co.com
 googleuserconten744564567657465sg75.com
 goosepit.com
+gopath.id # cloaking
 gophatdat.com
 goplay00.club
 goplay01.club
@@ -15603,6 +15624,7 @@ hometogel91.com
 hometowndays.org
 homeworkfortune.com
 homeworkhelp.co.com
+homia.link # cloaking
 hominyhominy.com
 hommemaker.com
 honda-animas.com.mx
@@ -16246,6 +16268,7 @@ image-resource77.cloud # cdn
 image4d.me
 image77.xyz
 imagebkbmxs.com
+imagecache.xyz # cdn
 imagecurl.hospital
 imagedel.com
 imageharga.com
@@ -16337,6 +16360,7 @@ impactmodels.com.mx
 impactomedia.com.mx
 impactsigns.org
 impactxoft.com
+imperialdc.com # subdom : togel.imperialdc.com
 imperiasp150.co.uk
 impian2.fun
 impian2istana.xyz
@@ -16359,6 +16383,8 @@ inak918my1.com
 inamala.com
 inamen.xyz
 inapersero.com
+inatergacor.art
+inatergacor.com
 inatips.com # all subdom move to dead_judol_domains list
 inatogel.us # subdom : login5.inatogel.us
 inauguralscholar.com
@@ -16417,6 +16443,7 @@ indo500altenatif.lol
 indo666gacor.site
 indo6dtoto.fun
 indo6dtoto.top
+indo911vip.com
 indoagent188.casa
 indobestspices.id
 indobet-ku.com
@@ -16679,8 +16706,11 @@ inisubur88.org
 initogel-top1.store
 initogel.click
 initogel.com
+initogel.xyz
 initogelhari.com
 initogeljaya.com
+initogelsk.online
+initogelsk.space
 initogelsni.store
 iniulti300.xyz
 iniunogg888.com
@@ -16804,6 +16834,7 @@ iontoggeelll.co
 iontogggelll.co
 iontogggelll.info
 iontoogeelll.co
+iontoto12.world # subdom : toto.iontoto12.world
 ionwin77gacor.icu
 ioonnntttoogelll.co
 ioonntogell.co
@@ -16884,6 +16915,7 @@ iroyal88b.com
 iroyal88c.com
 irphotography.org
 irsslegacy.com
+is-great.net # subdom : 178-us.is-great.net
 isabelwangpontoppidan.site
 isalbi.com
 isama88.net
@@ -17481,6 +17513,7 @@ jawara88x.site
 jawara88x.xyz
 jawaraolx.pro
 jawirmanis.com # subdom : bonus.jawirmanis.com
+jaworskismarket.com # subdom : togel.jaworskismarket.com
 jaxblacktransportation.com
 jaxtowncarlimo.com
 jaya.semuacaritogel.org
@@ -18999,6 +19032,7 @@ keywordstudio.com
 kezkaprinting.com
 kfcrenyah.baby
 kfdev.ca
+kfl6y24a.com
 kg-game.com # cloaking
 kg77.space
 kgagnon.com
@@ -19505,6 +19539,7 @@ kontakniastoto.com
 kontakofficial.site
 kontenseru.com 
 kontol4d.com
+kontraktor-waterboom.com
 kookburgerbar.com
 koopadventureplayground.com
 kopi77g2.com
@@ -19512,6 +19547,7 @@ kopi77h1.com
 kopiaren5.com
 kopibeta.com
 kopihoki.beauty
+kopikren.fun # subdom : b16.kopikren.fun
 kopisusu3gacor.com
 kopisusubro.xyz
 korazo2.com
@@ -19962,6 +19998,7 @@ laechampion.com
 laemilenial.com
 laentradahighschool.org
 laesquinachalaca.com
+laestaciondenieblas.com
 laetotokudaliarcuan.com
 lafayetteacademyno.org
 lafermedupezet.com
@@ -20325,6 +20362,7 @@ lcomp5913373.fco45xzxz.com
 lcspnq.com # subdom : koloni4d.lcspnq.com singaslot.lcspnq.com
 lctsoluciones.com.co
 lcvhpumt.com # subdom : g924ob.lcvhpumt.com
+lcyc.site # all subdom list in dead_judol_domains.txt
 ldacr.org
 ldiikalsel.org
 ldsparentcoach.org
@@ -20674,6 +20712,7 @@ line35260.com
 line35462.com
 line36458.com
 line37445.com
+line37784.com
 line38467.com
 line5.airbet88-vip.com
 line77.vip
@@ -20688,6 +20727,7 @@ linenandlavender.net
 lineslot88resmi.club
 linetogel73.com
 linetogel788.com # subdom : duka.linetogel788.com merapi.linetogel788.com
+linetogelasli.com
 linextulsatrucknvanupfitters.com
 lingkar.digital # cdn
 lingkaranmerah.online
@@ -20764,6 +20804,7 @@ linkairbet88pro14.xyz
 linkakses.io # cloaking
 linkaksesrtp-rjc.cc
 linkakungacor.vip
+linkalt.link # cloaking
 linkaltairbet88slot.info
 linkalternatif-lagagame77.click
 linkalternatif-lagagame77.club
@@ -20847,6 +20888,7 @@ linkibl.me # cloaking
 linkin.bio # cloaking
 linkindoslots.cam
 linkingcode.com
+linkiontogel.com
 linkisitoto.com
 linkisitoto.net
 linkisitoto.org
@@ -20879,6 +20921,7 @@ linklxtoto.info
 linklxtoto.net
 linklxtoto.org
 linkmain.click
+linkmalukutoto7.com
 linkmangga2bet2026.online
 linkmangga2bet2026.site
 linkmangga2bet2026.space
@@ -22346,6 +22389,7 @@ main-menara188.com # subdom : a7.main-menara188.com
 main.rtpnagahoki88.com
 main.topanwinsuper.com
 main06.mahjong88site.fun
+main178.space
 main2.cb88-allinonegames.com
 main99-theslot777.lol
 main9koi.info
@@ -22364,6 +22408,7 @@ maindinigen.org
 maindisabun69.com
 maindisini.rtpsrajamahjong.com
 mainditaysen.xyz
+mainerje-99.xyz
 mainestreetcafe.com
 mainfanta2.live
 maingameslot.id
@@ -22488,6 +22533,7 @@ maloney4mayor.co.uk
 malpashotel.com
 malpassfamilymusic.com
 malta-lotto.com
+maluku4d.online
 maluku4dgacor.com
 maluku4djaminmenang.com
 maluku4dpastimaxwin.com
@@ -22497,7 +22543,26 @@ maluku4dterbaru2024.com
 maluku4dtopnomor1.com
 maluku4dvip.com
 maluku4superhokky.com
+malukubelajar.id
+malukubiru.com
 malukugacor2025.com
+malukuhadiah.com
+malukuidntoto.com
+malukukota11.com # subdom : vv3011.malukukota11.com
+malukusakti.com
+malukusinar.com
+malukutogel.online
+malukutoto-ntsad-ny.com # subdom : login.malukutoto-ntsad-ny.com
+malukutoto.app
+malukutoto.biz
+malukutoto.cc
+malukutoto.com
+malukutoto.cyou
+malukutoto3.com
+malukutoto6.com
+malukutoto8.com
+malukutotogacor.com
+malukutotomaluku.com
 mam2025.org
 mama-guide.com
 mamabet.me
@@ -22911,7 +22976,7 @@ masukgan.com # cloaking
 masukhurajp.co
 masukkudapoker.site
 masukkudapoker.space
-masuknih.com # subdom : ina59.masuknih.com
+masuknih.com # subdom : ina59.masuknih.com ina52.masuknih.com
 masukputra.info
 masukrtpplayslots88.cam
 masuksini.monster
@@ -23231,9 +23296,11 @@ mediakampar.com
 medialablimburg.nl
 mediapedomanindonesia.com
 mediaplazashop.com
+mediaprousa.com
 mediarestorasi.com
 mediastart.net
 mediatuak.cyou
+medicarepathlab.com
 medicdocs.com
 medicinainternapanama.com
 medicine20congress.com
@@ -23700,6 +23767,7 @@ minecraftau.co
 minersboss.com
 mines-game.com
 minggirlumiskin.xyz
+mingguantoto12.com
 mingxingcai.com
 mini-1221.rest
 mini1221best.org # subdom : jackpot.mini1221best.org
@@ -24473,6 +24541,7 @@ mymm88.net
 myneighborandme.com
 mynwu.org
 mynylottery.org
+myoeddie.com
 myowncircleofconfusion.com
 mypageweb.com
 mypartytoo.com
@@ -24702,6 +24771,7 @@ nationsmedia.org
 natipuj.eu
 nativerestaurant.co.uk
 natmccallracing.com
+natogelon.info
 natural5massage.com
 naturalfoodseries.org
 naturalgreen29.com
@@ -24756,6 +24826,7 @@ nccpn.org
 nchairstudio.net
 nche-upgrade.donordepot.com
 ncipptc.org
+ncodocs.com
 ncstc-network.org
 nctrails.org # cloaking
 nd-2121.com
@@ -24768,6 +24839,8 @@ nebraskalottery.live
 necdriver.com
 nedmcclain.com.infra.camelspit.org
 needforleed.net
+needtoeatsd.com
+needtoeatsd.firehostapp.com
 neermantransport.com
 neftipedia.com
 negaoctet.org
@@ -25381,6 +25454,7 @@ nttlottery.com
 nu-desine.com
 nucim.org
 nudirectsexdating.nl
+nueceskids.com
 nuengkuaat.cfd
 nuevil.com
 nuj.us.com
@@ -25917,13 +25991,19 @@ on.freep.com # cloaking
 on.newschannel5.com # cloaking # bad ssl
 on.ufc.com # cloaking
 on.wtsp.com # cloaking
+on30613.com
 on31752.com
 on31874.com
 on32920.com
 on33176.com
+on39137.com
+on58249330ef.com
 on68.design
+on68202441ef.com
 on68i.com
 on68net.com
+on77951688ef.com
+on85990.com
 onallfourscatsitting.com
 onan.districtdining.smccd.edu
 onblackheath.com
@@ -26701,6 +26781,7 @@ palmorganized.com
 palmshotelclub.com
 palmtreelandscaping.com
 paloom.com
+palottery.pa.gov
 palottery.state.pa.us
 palottery.us
 palu-pools.com
@@ -27227,6 +27308,7 @@ pdcsafety.com
 pdgax.ru.com
 pdgitangerang.com
 pdk3mi.id
+pdmajugroup.online
 pdn99.com
 pdr-888.com
 pdsri2025.com
@@ -27266,6 +27348,8 @@ pedasgila.icu
 pedasgila.top
 pedelah.space
 pedetogel.fit
+pedetogel.store # subdom : toto9.pedetogel-store.com
+pedetogelya.com
 pedia4d66.shop
 pedia4d68.shop
 pedia4d69.shop
@@ -28010,6 +28094,7 @@ playme88.net
 playmtt99.com # subdom : live.playmtt99.com gacor1.playmtt99.com
 playnwin.link # cloaking
 playombak126.lol
+playpoker369.baby
 playrikvip.guru
 playsabi.shop
 playsandplayersgallery.com
@@ -28137,6 +28222,8 @@ pokaslotvip.shop
 pokatop.vip
 pokefallspalmharbor.com
 poker1.site
+poker369.com
+poker369core.com
 poker855.com
 poker855jp.info
 poker855pkv.com
@@ -28614,6 +28701,7 @@ prediksikuncipopo.id
 prediksilaetotoakurat.com
 prediksilive.xyz
 prediksimacau.site
+prediksimaluku.com
 prediksimastogel1.com
 prediksimawar500.boats
 prediksimawar500.digital
@@ -28674,7 +28762,7 @@ prediksitogelpunktoto.com
 prediksitogelrogtoto1.info
 prediksitogelroratoto.site
 prediksitop88.com
-prediksitoto12stars.pro # subdom : 94.prediksitoto12stars.pro 16.prediksitoto12stars.pro
+prediksitoto12stars.pro # all subdom list in dead_judol_domains.txt
 prediksitoto188aja.cfd
 prediksitoto4d.net
 prediksitoto4d.web.id
@@ -28828,7 +28916,7 @@ promdressescheap.com
 promitnow.com
 promo-buntogelmantap.online
 promo-kita.vip
-promo-raban12.lol # subdom : promo12.promo-raban12.lol promo11.promo-raban12.lol
+promo-raban12.lol # all subdom list in dead_judol_domains.txt
 promo1.penida.bet
 promo138amp.semrush.st
 promo138j.de
@@ -28877,6 +28965,7 @@ promosihinototo.com
 promosimika2.com
 promosipolototo.lol # subdom : polo1.promosipolototo.lol
 promosiptbola.com
+promositoto12menang.xyz # subdom : 3.promositoto12menang.xyz
 promosiuang.com
 promosiutamabet.info
 promosiyutogell.com
@@ -29085,6 +29174,8 @@ pusat4dtext.co
 pusatdata-aman.com
 pusatdewi.com # subdom : sikooobagiduo.pusatdewi.com
 pusatgame.link 
+pusatinfotogelon.com
+pusatinfotogelup39.com
 pusatjp.live # cloaking
 pusatjudi.id
 pusatjudionline-s.com
@@ -29301,6 +29392,7 @@ qqvictoryone.com
 qr-isushiparadis.munu.shop
 qr777a9.com
 qralx-netzme.com
+qrhop.org # cloaking
 qriscepatcola.com
 qriskilatsisil4d.site
 qs88-bet.tv
@@ -29362,6 +29454,7 @@ quotchemical-bin.info
 quoteshunger.com
 qupbbq.com
 qurl.bio # cloaking
+qzeusq.baby
 qzskuxotrcof.sbs # cloaking
 qzz.io # subdom : cdn.rockstar.qzz.io shortix.qzz.io # cloaking
 r-pizza.com
@@ -29485,6 +29578,7 @@ raja787.store
 raja787air.xyz
 raja787it.xyz
 raja88jp12.lat
+raja99.org
 rajaa-bbom.space
 rajaabom-pp.space
 rajaakurat-maxwin02.shop
@@ -29502,6 +29596,7 @@ rajabandot.lol
 rajabandot.me
 rajabandot.wiki
 rajabandot114.com
+rajabandot12.com
 rajabandot13.com
 rajabandot142.com
 rajabandot15.com
@@ -29515,6 +29610,7 @@ rajabandotdamai61.com
 rajabandotevent.com
 rajabandotlomba.com # subdom : klasemen01.rajabandotlomba.com
 rajabandotsire.site
+rajabandotstar17.com
 rajabandotstar2.com
 rajabandotsuper19.com
 rajabandotsuper30.com
@@ -29690,7 +29786,7 @@ ramadasanfranciscoairport.com
 ramalan.info # all subdom list in dead_judol_domains.txt
 ramalan.site # subdom : ular8.ramalan.site
 ramalanangka-tototogel.com
-ramalaninitogel.live # subdom : 8kmq5azji.ramalaninitogel.live
+ramalaninitogel.live # all subdom list in dead_judol_domains.txt
 ramalanmbahgeng.info
 ramalanpamansam.dev
 ramalanpamansam.my
@@ -29740,6 +29836,8 @@ rapreup.com
 raptorecho.vip
 rapydscript.com
 rarabet.com
+raretoto12.net
+raretoto12.org
 rarevapestore.com
 rarin.org
 rarszz.xyz
@@ -30346,10 +30444,12 @@ riyadhjobstoday.com
 riyadhpools.com
 rizkynadiateknik.id
 rizzio.io
+rj99.site # cloaking
 rjbaccarat.biz
 rjbet77a.net
 rjbom.ink # cloaking
 rjbom.link
+rjbutama.me # cloaking
 rjclkgold.space
 rjlprecisioneng.co.uk
 rjmacau.live # subdom : alt2.rjmacau.live
@@ -30706,6 +30806,7 @@ rr2977.com
 rr2hahaspin.com
 rr2spartaza.com
 rr3199.com
+rr33r55.com
 rr5234.com
 rr88-premium.com
 rr88.auction
@@ -30969,6 +31070,7 @@ rtp.xn--j1abio.vip
 rtp001.asdjitu.online
 rtp05.republik365.live
 rtp1-aatotocuan.online
+rtp1-pk369.mom # subdom : akurat.rtp1-pk369.mom
 rtp1-sendok88.xyz
 rtp1.hokiwin33.lol
 rtp1.jesoslotrtp.rest
@@ -31225,6 +31327,7 @@ rtpgacorinisj.online
 rtpgacorkalimen.com
 rtpgacorkeren777.xyz
 rtpgacorm77.shop
+rtpgacorpastibikinketagihan.com
 rtpgacorpeso138.org
 rtpgacorplay77.store
 rtpgacorpoka.club
@@ -31332,6 +31435,7 @@ rtpindotogelku.vercel.app
 rtpindovegas.site
 rtpinds.today
 rtpinfo.vip
+rtpinitogel.site # subdom : f6d03be60.rtpinitogel.site
 rtpiran.info
 rtpirit4d-maxwin15.online
 rtpistana8899-rahasia.shop
@@ -31860,7 +31964,7 @@ rtptopslot88duku.xyz
 rtptopslot88limo.xyz
 rtptopslot88madu.xyz
 rtptopslot88raja.xyz
-rtptoto12zamrud.pro # subdom : 1.rtptoto12zamrud.pro
+rtptoto12zamrud.pro # subdom : 1.rtptoto12zamrud.pro 10.rtptoto12zamrud.pro
 rtptotohok.info
 rtptotokita.com
 rtptotoslot.net
@@ -32050,6 +32154,7 @@ rwifo.com
 rwin.support
 rwinx.com
 rwsbmiami.com
+rx-adv.com
 rxwin88.com # subdom : m.rxwin88.com cdn.rxwin88.com
 ryts3.com
 ryzo.link # cloaking
@@ -32109,12 +32214,16 @@ saasfe.com
 sabadell.eu.com
 sabah-lottery.com
 sabalex.co.uk # backlink
+sabalogin.shop # subdom : alt.sabalogin.shop
 sabangbetku.com
 sabangbetqr.com
 sabangjitu22.site
 sabangpoolstoday.com
 sabapools.com
 sabarneng.vip
+sabatotoke.com
+sabatotologin.com
+sabaye.space
 sabercoding.com
 sabibos.shop
 sableng88-go.online
@@ -33105,7 +33214,7 @@ shio4dpjuara.com
 shio4dpmantap.com
 shio4dprtp.com
 shio4dpwin.com
-shiofly.store # subdom : s10.shiofly.store
+shiofly.store # subdom : s10.shiofly.store s46.shiofly.store
 shiotogel4dk.xyz
 shiotogel4dm.store
 shiotogel4dz.live
@@ -34069,6 +34178,7 @@ smythirishsetters.com # lander
 sn88.today
 sn88a.br.com
 sn88aa.com
+snafu77.com # cdn
 snake78.com
 snaosibegwp.net
 snap4business.com
@@ -34367,6 +34477,7 @@ spanyollottery.com
 spanyolpools.com
 sparkalignersortodontia.com
 spartyskabob.com
+spath.my # cloaking
 spay.finance
 spbischof.com
 spbubanteng.com
@@ -36137,6 +36248,7 @@ tglplusnoindex.vip
 tglplustip.vip
 tglsm-lgn.online
 tglsm-lgn.xyz
+tglup89.com
 tglyuk88.com
 tha-bet.pro
 tha58.org
@@ -36493,6 +36605,7 @@ thevisioncoaching.com
 thewaylanders.com
 thewebagency.io
 thewelding.pro
+thewildsf.com
 thewiltongarage.com
 thewindupbird.com
 thewinesourceonline.com
@@ -36702,6 +36815,7 @@ tk-games-store.com
 tk69group.xyz
 tk88.feedback
 tk88.now
+tk8813.com
 tk88bet.jpn.com
 tk88ll.com
 tk99.tv
@@ -36769,12 +36883,15 @@ togel.bashfordjewelry.site
 togel.online # subdom : prediksi-lisa.togel.online prediksi88.togel.online
 togel.orgikotajombang.org
 togel.top
+togel.us.org
 togel118.online
 togel118c.info
 togel123wow.com
 togel158.org
 togel158c.com
 togel158siaga.com
+togel178.live
+togel178.us
 togel178x.com
 togel4d.com.de
 togel88.asia
@@ -36814,7 +36931,11 @@ togelmugen.com
 togelmurah.com
 togelno.com
 togelnomor.org
+togelon.com
+togelon.net
 togelon72.com
+togelon788.com # all subdom list in dead_judol_domains.txt
+togelon93.com
 togelonlen.info
 togelonline88.com
 togelonline88apk.com
@@ -36842,7 +36963,10 @@ togeltercepat.com
 togeltogel.id
 togeltotoprize.com
 togelup74.com
-togelup788.life # subdom : world.togelup788.life
+togelup76.com
+togelup788.life # all subdom list in dead_judol_domains.txt
+togelupidn-87.id # subdom : zone.togelupidn-87.id
+togelupidn.com
 togelwin.id
 togolottery.com
 tojogo.win
@@ -37161,6 +37285,7 @@ toto-seo.com
 toto-shot.com
 toto.pe # cloaking
 toto.sgpools.live
+toto12.io
 toto12.online
 toto12boston.net
 toto12chip.net
@@ -37168,6 +37293,7 @@ toto12diamond.com
 toto12jet.com
 toto12player.org
 toto12redgold.xyz
+toto12wangi.org
 toto12wind.online
 toto15asli.com
 toto15oke.com
@@ -38229,7 +38355,10 @@ up30001.com
 up32779.com
 up33784.com
 up39987.com
+up76249.com
+up79434.com
 up80098.com
+up86822.com
 upbeathealthwellbeing.com
 upblog999.net
 upcristo.com
@@ -39734,6 +39863,7 @@ wifitoto.co
 wifitoto86.com
 wifitotopromo.com
 wifitotoshj.com
+wig.chat # subdom : secure.wig.chat 
 wih69.my # cloaking
 wih69digital.com
 wiidewii.com
@@ -40033,6 +40163,7 @@ wmacc.org
 wmazhomes.com
 wmfmannequin.com
 wmn4wmn.com
+wn9oysterbar.com
 wnn25.com # subdom : dft.wnn25.com 
 wnsrstar.site
 woapp1.com
@@ -40546,6 +40677,7 @@ y2.yypetired.site
 y200mbagus.quest
 y2ycommunity.org
 y3.co.com
+y8v3v7i2.com # subdom : r2f1.y8v3v7i2.com
 ya-3114.com
 ya-4881.com
 ya-7723.com
@@ -40615,6 +40747,7 @@ yestotortp.site
 yetawf.com
 yeu88.vin
 yfe.uk.com
+ygace17.com
 ygpro4d.cc
 ygtoto.pro
 yhoo.com.mx
@@ -41305,7 +41438,8 @@ zowinmoi.comzpc.uk.com
 zpdy9543.com # subdom : r6r6.zpdy9543.com
 zphz8477.com # subdom : rk88.zphz8477.com
 zplmko.sa.com
-zrjcjf.ru.com
+zqq.bio # cloaking
+zqq.xn--6frz82g # cloakingzrjcjf.ru.com
 zrozumpsiakaikociaka.pl
 ztchinesecafe.com
 ztotoramai.store

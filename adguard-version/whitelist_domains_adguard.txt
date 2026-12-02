@@ -85,6 +85,7 @@
 ||storeedge.microsoft.com^
 ||storeedgefd.dsx.mp.microsoft.com^
 ||storeedgefd.xbetservices.akadns.net^
+||storesdk.xbetservices.akadns.net^
 ||tms2.palmplaystore.com^
 ||ts.talia.telkomsel.com^
 ||u9gbsaiobg.com^
@@ -124,25 +125,23 @@
 
 # trusted b-cdn.net subdom
 ||antaranews.b-cdn.net^
+||antaranews.com^
 ||bunnyfonts.b-cdn.net^
-||cdn.antaranews.com^
-||cdn.finansialku.com^
 ||dmca-images.b-cdn.net^
+||dmca.com^
 ||download-quranicaudio-com.b-cdn.net^
-||download.quranicaudio.com^
 ||finansialku.b-cdn.net^
+||finansialku.com^
 ||fonts.bunny.net^
 ||image.eu.atmndx.com^
-||image.tmdb.org^
-||images.dmca.com^
 ||impressions-img-eu.b-cdn.net^
+||quranicaudio.com^
 ||s3-symbol-logo.b-cdn.net^
-||s3-symbol-logo.tradingview.com^
 ||s3-tradingview.b-cdn.net^
-||s3.tradingview.com^
-||static.tradingview.com^
 ||tmdb-image-prod.b-cdn.net^
+||tmdb.org^
 ||tradingview-static.b-cdn.net^
+||tradingview.com^
 
 # trusted web.app
 ||albumsongandlyrics.com^
