@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/judol_domains.md5
 # Syntax: Adguard Domains (including possible subdomains)
-# Number of entries: 41453
+# Number of entries: 41461
 #
 #
 #
@@ -3812,6 +3812,7 @@
 ||apptaixiuonline.sa.com^
 ||appulos.us.com^
 ||aprc2024.org^
+||aprehender.org^
 ||aprendiendo.pecosa.pe^
 ||aprendizdeviajante.com^
 ||apricathailand.com^
@@ -4086,6 +4087,9 @@
 ||asia99viet.autos^
 ||asia99viet.life^
 ||asia99viet.site^
+||asia9qqx25.com^
+||asia9qqx26.com^
+||asia9sports.com^
 ||asiabet118-hoki.shop^
 ||asiabet118-viral.live^
 ||asiabet118lb.com^
@@ -7583,6 +7587,7 @@
 ||carlshafertowingllc.com^
 ||carlsongraciewestmore.com^
 ||carmer.com.au^
+||carnavalsf.com^
 ||carnocrown.vip^
 ||carolchanning.org^
 ||carolinakaucher.com^
@@ -9138,6 +9143,7 @@
 ||daftartogelonlineterpercaya.xyz^
 ||daftartoto.co^
 ||daftarvinaslot.vip^
+||daftarwebs.com^
 ||daftarwiltoto4d.com^
 ||daga-app.com^
 ||daga.gay^
@@ -12223,6 +12229,8 @@
 ||extrabonuslatoto.info^
 ||extrabonuspulitoto1.info^
 ||extradul.xyz^
+||extralargesix.com^
+||extrasolute.com^
 ||extrathebest.com^
 ||extratogelmaju.com^
 ||extrawla.com^
@@ -20811,7 +20819,7 @@
 ||linkalternatif-lagagame77.vip^
 ||linkalternatif-lagagame77.xyz^
 ||linkalternatif.online^
-||linkalternatifdewavegas.online^
+||linkalternatifasia9qq01.comlinkalternatifdewavegas.online^
 ||linkampku.com^
 ||linkampnaik.site^
 ||linkarwah.xyz^
