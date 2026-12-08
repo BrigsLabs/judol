@@ -31,7 +31,7 @@ amp-api.apps.apple.com
 amp-api.media.apple.com
 api-a.op-mobile.opera.com
 as.talia.telkomsel.com
-asia2.ocws1.live.com.akadns.net
+asia2.roaming1.live.com.akadns.net
 bluebird.id
 cdn.awsusor1.fds.api.mi-img.com
 chatapp-admin.line-scdn.net
@@ -64,8 +64,6 @@ officediscovery.apckoreace961516.office-ice-discovery.koreacentral-prod.cosmic.o
 op.mykonf.com
 openapi-id.op-mobile.opera.com
 openapi-in.op-mobile.opera.com
-outspot-ams-vip1.op-mobile.opera.com
-outspot-sg-vip1.op-mobile.opera.com
 p16-lemon8-sign-sg.tiktokcdn.com
 pps-token.op-mobile.opera.com
 prd-real.lisa2.verda2.akadns.net
@@ -76,7 +74,6 @@ redirector.googlevideo.com
 redirector.gvt1-cn.com
 redirector.gvt1.com
 restart-api.palmplaystore.com
-sfds-geo.xbetservices.akadns.net
 sg-allmusic-api-adv.allsaints.tv
 sg-mi-api-server.allsaints.tv
 sg-o-api-server.allsaints.tv
@@ -84,8 +81,6 @@ sg01.tt-freeflow.lego3.tdnsliveovs2.com
 storage.live.com
 storeedge.microsoft.com
 storeedgefd.dsx.mp.microsoft.com
-storeedgefd.xbetservices.akadns.net
-storesdk.xbetservices.akadns.net
 tms2.palmplaystore.com
 ts.talia.telkomsel.com
 u9gbsaiobg.com
@@ -98,10 +93,9 @@ w.hcaptcha.com
 webcast16-normal-c-alisg.tiktokv.com
 www.cgv.id
 www.charm.co.id
+xbetservices.akadns.net
 
 # from cdn
-# incapdns.net # whitelist 
-# sgp1.digitaloceanspaces.com # whitelist
 a1211.dscr.akamai.net # whitelist 
 a1570.dscb.akamai.net # imagizer.imageshack.com
 cdn.datatables.net # whitelist
@@ -150,6 +144,12 @@ albumsongandlyrics.web.app
 albumcancionyletra.web.app
 fun-fanta-barcode.web.app
 fun.fanta.id
+
+#Temp
+#outspot-ams-vip1.op-mobile.opera.com
+#outspot-sg-vip1.op-mobile.opera.com
+#incapdns.net 
+#sgp1.digitaloceanspaces.com
 
 # from https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/spam-tlds-allow-onlydomains.txt
 nation.africa
@@ -548,7 +548,6 @@ fmhy.lol
 guns.lol
 hubcloud.lol
 io.lol
-kizuki.lol
 lemy.lol
 library.lol
 mainos.lol
@@ -1146,6 +1145,7 @@ maxwellcat.world
 meming.world
 mnetplus.world
 mnr.world
+reasonstobecheerful.world
 shitposter.world
 tokki.world
 unidays.world

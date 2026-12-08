@@ -4,10 +4,10 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/cdn_support.md5
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 3988
+# Number of entries: 3989
 # CDNs supporting site (may contains false positive)
-#res-odx.op-mobile.opera.com
-#res-odx.op-mobile.opera.com.cdn.cloudflare.net
+#
+#
 1004834818.rsc.cdn77.org
 10322apk.deliber.net
 10fr4ame-b3stweeb.xyz
@@ -80,6 +80,7 @@ api-99gaming-live-2-default-rtdb.firebaseio.com
 api-fortune-live-1-default-rtdb.asia-southeast1.firebasedatabase.app
 api-giga-ns2-1-default-rtdb.firebaseio.com
 api-giga2-ns3-1-default-rtdb.firebaseio.com
+api-giga3-ns3.firebaseapp.com
 api-giga4-ns2-default-rtdb.firebaseio.com
 api-giga7-ns2-default-rtdb.firebaseio.com
 api-giga8-ns2-1-default-rtdb.firebaseio.com
