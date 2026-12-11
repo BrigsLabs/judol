@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/cdn_support.md5
 # Syntax: Adguard Domains (including possible subdomains)
-# Number of entries: 3989
+# Number of entries: 3988
 # CDNs supporting site (may contains false positive)
 #
 #
@@ -810,7 +810,6 @@
 ||mplay-live-2-default-rtdb.firebaseio.com^
 ||mplay-live-4-default-rtdb.firebaseio.com^
 ||mplay-live-5-default-rtdb.firebaseio.com^
-||mr-z01.tm-azurefd.net^
 ||ms.askcas23ssksd.co^
 ||multi-chat.info^
 ||mutami845.wordpress.com^

@@ -52,10 +52,12 @@
 ||launcher-h3.shalltry.com^
 ||libra16-normal-alisg.tiktokv.com^
 ||libra16-normal-useast5.tiktokv.us^
+||libra22-normal-alisg.tiktokv.com^
 ||libra32-normal-alisg.tiktokv.com^
 ||line8-code-push-prod.oss-ap-southeast-5.aliyuncs.com^
 ||magazine-api-gl-01.heytapmobile.com^
 ||news-id.feednews.com^
+||o0jhq1eddnvbx0lcsgceqgo9lgxjszdl.aliyunwaf1.com^
 ||ocws.officeapps.live.com^
 ||odc.officeapps.live.com^
 ||officeclient.microsoft.com^
@@ -67,6 +69,7 @@
 ||p16-lemon8-sign-sg.tiktokcdn.com^
 ||pps-token.op-mobile.opera.com^
 ||prd-real.lisa2.verda2.akadns.net^
+||prod-spo01-073-nam-westus-api.cosmic.1drv.com^
 ||prod-spo01-107-nam-eastus2-api.cosmic.1drv.com^
 ||pull-flv-l11-sg01.tiktokcdn.com^
 ||recent.svc.cloud.microsoft^
