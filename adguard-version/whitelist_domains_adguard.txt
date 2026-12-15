@@ -38,6 +38,7 @@
 ||connect.detik.com^
 ||d1dsmzt7p0k2o8.cloudfront.net^
 ||d1k44gymace6is.cloudfront.net^
+||d1l8l3rp33cdzs.cloudfront.net^
 ||d1uge9fya48pu3.cloudfront.net^
 ||d1ugiog4folx3c.cloudfront.net^
 ||dgs.talia.telkomsel.com^
@@ -127,10 +128,12 @@
 ||dmca-images.b-cdn.net^
 ||dmca.com^
 ||download-quranicaudio-com.b-cdn.net^
+||evoz2mcr2k2.b-cdn.net^
 ||finansialku.b-cdn.net^
 ||finansialku.com^
 ||fonts.bunny.net^
 ||image.eu.atmndx.com^
+||imagetmdb.b-cdn.net^
 ||impressions-img-eu.b-cdn.net^
 ||quranicaudio.com^
 ||s3-symbol-logo.b-cdn.net^

@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/cdn_support.md5
 # Syntax: Adguard Domains (including possible subdomains)
-# Number of entries: 3988
+# Number of entries: 3990
 # CDNs supporting site (may contains false positive)
 #
 #
@@ -82,6 +82,7 @@
 ||api-giga2-ns3-1-default-rtdb.firebaseio.com^
 ||api-giga3-ns3.firebaseapp.com^
 ||api-giga4-ns2-default-rtdb.firebaseio.com^
+||api-giga6-ns2-default-rtdb.firebaseio.com^
 ||api-giga7-ns2-default-rtdb.firebaseio.com^
 ||api-giga8-ns2-1-default-rtdb.firebaseio.com^
 ||api-giga9-ns2-1-default-rtdb.firebaseio.com^
@@ -379,6 +380,7 @@
 ||d9qj2d9ngy.vuprppwldvo.com^
 ||d9qj2d9ngy.vuprppwldvo.com.queniuaa.com^
 ||daedallus.com^
+||daqrbuid0i99e.cloudfront.net^
 ||data-288.sgp1.cdn.digitaloceanspaces.com^
 ||data.alwayswinpp.com^
 ||dataconnect.sbs^
@@ -524,6 +526,7 @@
 ||gd88.app^
 ||gearjib.com^
 ||gemswin.sgp1.cdn.digitaloceanspaces.com^
+||gerobakgambar.sgp1.cdn.digitaloceanspaces.com^
 ||getairank.top^
 ||ghoulfire.pro^
 ||gifrogtoto.sgp1.digitaloceanspaces.com^
@@ -901,8 +904,6 @@
 ||playtech-event.cross-ss.com^
 ||plcl.me^
 ||pmk.ac.id^
-||png-res.png999.com^
-||png999.com^
 ||png999.com^
 ||pngusdt.com^
 ||pnimg.asgard-bifrost.com^
@@ -1150,6 +1151,7 @@
 ||tianlonghi.com^
 ||tiktakimage.shop^
 ||tiktakspace.cc^
+||tiktokcdn.fra1.digitaloceanspaces.com^
 ||tinypic.host^
 ||tk.mowell.tech^
 ||tko77game.pro^

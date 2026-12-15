@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/judol_domains.md5
 # Syntax: Adguard Domains (including possible subdomains)
-# Number of entries: 41461
+# Number of entries: 41506
 #
 #
 #
@@ -526,6 +526,7 @@
 ||35hamtoto.com^
 ||35rtpslotsakura.xyz^
 ||360junkies.com^
+||364stu.com^
 ||365aud.co^
 ||365banker.com^
 ||365bbqrestaurant.com^
@@ -621,9 +622,11 @@
 ||46.solarbotics.net^
 ||4687123mb777.xyz^
 ||46lc88.com^
+||475vwx.com^
 ||47lc88.com^
 ||48lc88.com^
 ||48xj.us.com^
+||492bwn.com^
 ||49lc88.com^
 ||49rtpslotsakura.xyz^
 ||49sresult.co.za^
@@ -835,6 +838,7 @@
 ||678factions.com^
 ||67uu88.com^
 ||684268.com^
+||687abc.com^
 ||6886win.rocks^
 ||68gamebai.ae.org^
 ||68gamebai.gift^
@@ -1429,6 +1433,7 @@
 ||8xx.space^
 ||9-uu88.com^
 ||9.rtptoto12ceria.pro^
+||905xslot.com^
 ||90phut.ad^
 ||90phut.my^
 ||90phut.radio.fm^
@@ -1891,6 +1896,7 @@
 ||ad88.app^
 ||ad88.com.mx^
 ||ad88.pink^
+||ad88v8.com^
 ||ada-solutions.com^
 ||adadewa.fun^
 ||adadisini.id^
@@ -5350,6 +5356,7 @@
 ||beechwoodinn.com^
 ||beef-meer.de^
 ||beeg.media^
+||beely.bio^
 ||beercanhill.com^
 ||beeremover.com^
 ||beerstarlight.site^
@@ -8015,6 +8022,7 @@
 ||chateau-durtal.com^
 ||chateauclosluce.com^
 ||chateaurousseau.farmstand46.com^
+||chatgacor.live^
 ||chatgacor.net^
 ||chatpoker88.org^
 ||chatsaja.net^
@@ -9017,6 +9025,7 @@
 ||cvtogelmainset.com^
 ||cvtogelnih.org^
 ||cvtotogel.com^
+||cvweejo56.com^
 ||cwbestphotoeditors.online^
 ||cwcoffeepontianak.com^
 ||cwdjr.net^
@@ -11395,6 +11404,7 @@
 ||dunia.pkrratingtab.com^
 ||duniaa.click^
 ||duniabento4d.com^
+||duniabermain.net^
 ||duniabet303-gcr.com^
 ||duniabet303.com^
 ||duniabet303sop.store^
@@ -13338,6 +13348,7 @@
 ||gacorbospro.com^
 ||gacordewascorezona.cyou^
 ||gacoriblbet.pro^
+||gacorinsurgawin.com^
 ||gacoriosbet.com^
 ||gacork86.xyz^
 ||gacorkan77.info^
@@ -13465,7 +13476,9 @@
 ||gambling1000.com^
 ||gambling360.com^
 ||gamblingcommission.gov.uk^
+||gamblingforus.com^
 ||gamblingindustrynews.com^
+||gamblinginfos.com^
 ||gamblingtalk.net^
 ||gambol.sbs^
 ||gambolhoki.xyz^
@@ -13969,6 +13982,7 @@
 ||germanylotto4d.com^
 ||germanypools.com^
 ||germanypools4d.com^
+||gerobakgambar.com^
 ||gerp.gsquared.com.au^
 ||geserdulu.com^
 ||geserdulu.com^
@@ -13990,6 +14004,7 @@
 ||getducked.com^
 ||getduckedmy.com^
 ||getexsited.xyz^
+||getgenedp.com^
 ||gethoops.com^
 ||getkolkatanews.com^
 ||getlawnstar.com^
@@ -14199,6 +14214,7 @@
 ||gm021.situsgm.com^
 ||gm021.xyz^
 ||gm4y.com^
+||gmenshth.com^
 ||gmi99gcr.site^
 ||gmnc.bz^
 ||gmnc.casino^
@@ -14217,8 +14233,11 @@
 ||gmtslot.top^
 ||gmuclubfootball.com^
 ||gmupsa.com^
+||gnmethybalin.com^
 ||gnrbarulogin.site^
 ||gnrtoto58.info^
+||gntizarozide.com^
+||gntizarozide.xyz^
 ||go-88.casino^
 ||go-dokter88.xyz^
 ||go-hebat.vip^
@@ -14575,6 +14594,7 @@
 ||graphicarea.h2h.net^
 ||graphicrevolutions.com^
 ||graphicsbyomar.com^
+||gratis-wetten.com^
 ||gratis25k.top^
 ||gratisfilmpjes.nl^
 ||gratisluckyspin.com^
@@ -15213,7 +15233,11 @@
 ||heritagesuper.com^
 ||hermanngasse.com^
 ||hermannlodging.com^
+||hermantoto.me^
+||hermantoto.net^
 ||hermantoto.vip^
+||hermantoto1515.com^
+||hermantoto788.life^
 ||hermes.microbladingla.com^
 ||hermes69.org^
 ||hermes69sky.com^
@@ -19496,6 +19520,7 @@
 ||kokaneecafe.com^
 ||koko138.us.com^
 ||koko138n.org^
+||koko288-pola.sbs^
 ||koko303-aj.com^
 ||koko33-tg.com^
 ||koko33-zf.com^
@@ -20919,6 +20944,7 @@
 ||linkku.best^
 ||linkku.me^
 ||linkku.my^
+||linkku.pro^
 ||linkku2.best^
 ||linklist.bio^
 ||linklokal69.mom^
@@ -22905,6 +22931,7 @@
 ||masirfun.id^
 ||masjidtuankumizan.gov.my^
 ||maskelynemagic.com^
+||maskfone.com^
 ||maskot88e.icu^
 ||maslele.pro^
 ||maslele.xyz^
@@ -28333,6 +28360,7 @@
 ||polanolimit.com^
 ||polapetirmerah.pro^
 ||polapintarolx.shop^
+||polapos4d55.xyz^
 ||polapromax.xyz^
 ||polaroid.tech^
 ||polartp-prediksi-iwantogel.com^
@@ -28480,6 +28508,8 @@
 ||portugalpools.com^
 ||portuguese-wine.com^
 ||portuguesemonument.org^
+||pos4d.com^
+||pos4dtogelslot03.com^
 ||pos88n.xyz^
 ||pos88site.shop^
 ||pos88site1.store^
@@ -28925,6 +28955,10 @@
 ||promo-buntogelmantap.online^
 ||promo-kita.vip^
 ||promo-raban12.lol^
+||promo004.com^
+||promo006.com^
+||promo008.com^
+||promo010.com^
 ||promo1.penida.bet^
 ||promo138amp.semrush.st^
 ||promo138j.de^
@@ -29365,6 +29399,7 @@
 ||qqlvxing.com^
 ||qqmacan24.com^
 ||qqmercywin.xyz^
+||qqmp4.com^
 ||qqolemama.net^
 ||qqpalacebos.com^
 ||qqpalaceweb.pro^
@@ -31958,6 +31993,7 @@
 ||rtpthaigacor.com^
 ||rtptiger138.space^
 ||rtptiger78.xyz^
+||rtptiktak.site^
 ||rtptogel88.pro^
 ||rtptokeslot88-com.site^
 ||rtptokeslot88-sbt.site^
@@ -34087,6 +34123,7 @@
 ||slotsgg.dev^
 ||slotsggoke.xyz^
 ||slotsnolimit.shop^
+||slotsofvegaslinks.com^
 ||slotsoo.com^
 ||slotspaceman.co.uk^
 ||slotspgsoft.shop^
@@ -35589,6 +35626,7 @@
 ||sydneydatadraw.online^
 ||sydneyevening.com^
 ||sydneyevening.net^
+||sydneyfunlotto.com^
 ||sydneyfunlotto.net^
 ||sydneylivetoday.com^
 ||sydneylivetoday99.com^
@@ -36729,6 +36767,8 @@
 ||tiketslot.bid^
 ||tikibarsolomons.com^
 ||tikislotx10000.site^
+||tiktakbos.com^
+||tiktaklord.com^
 ||tiktok.cn.com^
 ||tiktok88echo.com^
 ||tiktokpagelive.com^
@@ -39794,6 +39834,7 @@
 ||wettson7.com^
 ||weurman.com^
 ||wewhoki124.top^
+||wfewu82.com^
 ||wfgg7.com^
 ||wfyfjx.com^
 ||wg77asli.com^
@@ -40046,6 +40087,7 @@
 ||wingsianturi.com^
 ||wingsovermarquette.com^
 ||wingtogel.com^
+||winidnbet202.com^
 ||winit2.bet^
 ||winit3.bet^
 ||winjavaslot88.xyz^
@@ -40666,6 +40708,7 @@
 ||xx88mh.info^
 ||xx88n.org^
 ||xx88tv.com^
+||xx8a22.com^
 ||xx8vip9.com^
 ||xxgg.tech^
 ||xxgg.world^
@@ -40756,6 +40799,8 @@
 ||yeu88.vin^
 ||yfe.uk.com^
 ||ygace17.com^
+||ygace3.com^
+||ygace3.online^
 ||ygpro4d.cc^
 ||ygtoto.pro^
 ||yhoo.com.mx^
