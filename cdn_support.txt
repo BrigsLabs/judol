@@ -4,10 +4,10 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/cdn_support.md5
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 3990
+# Number of entries: 3992
 # CDNs supporting site (may contains false positive)
-#
 #mr-z01.tm-azurefd.net
+#limited-mbz200-ext-prod.giphy.map.fastly.net
 1004834818.rsc.cdn77.org
 10322apk.deliber.net
 10fr4ame-b3stweeb.xyz
@@ -714,13 +714,14 @@ lego138.sgp1.cdn.digitaloceanspaces.com
 lego77.sgp1.cdn.digitaloceanspaces.com
 les.sgp1.digitaloceanspaces.com
 lfiles.s3.eu-west-2.amazonaws.com
+lgtoto.nyc3.cdn.digitaloceanspaces.com
+lgtoto.nyc3.digitaloceanspaces.com
 lh3-dz.googleusercontent.com
 lic.alotcdn.com
 license.gonative.io
 lido-white-label.firebaseio.com
 ligasumut.com # subdom : img.ligasumut.com source.ligasumut.com
 lilamericapdx.com # hacked web
-limited-mbz200-ext-prod.giphy.map.fastly.net
 lineicons.com
 linkapk.org
 linkgacor.sgp1.cdn.digitaloceanspaces.com
@@ -2874,6 +2875,7 @@ hmlgroup.org
 hofamgroupfoundation.org
 homeschoolmomspray.org
 hongkonglive88.com
+hotelsavana.com # backlink
 hscomdns.com
 hypergenetics.org
 iaqny.com

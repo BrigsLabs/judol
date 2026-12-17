@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/cdn_support.md5
 # Syntax: Adguard Domains (including possible subdomains)
-# Number of entries: 3990
+# Number of entries: 3992
 # CDNs supporting site (may contains false positive)
 #
 #
@@ -714,13 +714,14 @@
 ||lego77.sgp1.cdn.digitaloceanspaces.com^
 ||les.sgp1.digitaloceanspaces.com^
 ||lfiles.s3.eu-west-2.amazonaws.com^
+||lgtoto.nyc3.cdn.digitaloceanspaces.com^
+||lgtoto.nyc3.digitaloceanspaces.com^
 ||lh3-dz.googleusercontent.com^
 ||lic.alotcdn.com^
 ||license.gonative.io^
 ||lido-white-label.firebaseio.com^
 ||ligasumut.com^
 ||lilamericapdx.com^
-||limited-mbz200-ext-prod.giphy.map.fastly.net^
 ||lineicons.com^
 ||linkapk.org^
 ||linkgacor.sgp1.cdn.digitaloceanspaces.com^
@@ -2874,6 +2875,7 @@
 ||hofamgroupfoundation.org^
 ||homeschoolmomspray.org^
 ||hongkonglive88.com^
+||hotelsavana.com^
 ||hscomdns.com^
 ||hypergenetics.org^
 ||iaqny.com^

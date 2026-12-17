@@ -15,6 +15,7 @@ bandlab.com # whitelist
 # from judol_domains_wildcard
 6119403.group3.sites.hubspot.net
 a2fcbecc7b7634c9484099978824a668-d99627c9b1d1dedd.elb.us-east-1.amazonaws.com
+aa2661054f4b6fc7c.awsglobalaccelerator.com
 aa7d4fa25597cad0f.awsglobalaccelerator.com
 adobsi.id
 ahoebn1bh2pos6t7glwb5n8pu6qsw8zq.aliyunwaf4.com
@@ -67,10 +68,12 @@ officediscovery.apckoreace961516.office-ice-discovery.koreacentral-prod.cosmic.o
 op.mykonf.com
 openapi-id.op-mobile.opera.com
 openapi-in.op-mobile.opera.com
+p-hermes2.grabtaxi.com
 p16-lemon8-sign-sg.tiktokcdn.com
 pps-token.op-mobile.opera.com
 prd-real.lisa2.verda2.akadns.net
 prod-spo01-073-nam-westus-api.cosmic.1drv.com
+prod-spo01-075-nam-westus-api.cosmic.1drv.com
 prod-spo01-107-nam-eastus2-api.cosmic.1drv.com
 pull-flv-l11-sg01.tiktokcdn.com
 recent.svc.cloud.microsoft
@@ -78,13 +81,16 @@ redirector.googlevideo.com
 redirector.gvt1-cn.com
 redirector.gvt1.com
 restart-api.palmplaystore.com
+roaming.svc.cloud.microsoft
 sg-allmusic-api-adv.allsaints.tv
 sg-mi-api-server.allsaints.tv
 sg-o-api-server.allsaints.tv
 sg01.tt-freeflow.lego3.tdnsliveovs2.com
+skyapi.live.net
 storage.live.com
 storeedge.microsoft.com
 storeedgefd.dsx.mp.microsoft.com
+tix.id
 tms2.palmplaystore.com
 ts.talia.telkomsel.com
 u9gbsaiobg.com
@@ -131,8 +137,10 @@ download-quranicaudio-com.b-cdn.net
 evoz2mcr2k2.b-cdn.net
 finansialku.b-cdn.net
 finansialku.com
+font-images.b-cdn.net
 fonts.bunny.net
 image.eu.atmndx.com
+images.fontspace.com
 imagetmdb.b-cdn.net
 impressions-img-eu.b-cdn.net
 quranicaudio.com
@@ -317,6 +325,7 @@ ravelin.click
 acstuff.club
 assettocorsa.club
 chinaq.club
+circulovicioso.club
 ctrl-c.club
 debian.club
 digipres.club
@@ -412,6 +421,7 @@ malware.expert
 gensa.family
 hns.family
 ktr.fan
+lemmy.fan
 os.fan
 haal.fashion
 raster.finance
@@ -663,6 +673,7 @@ gc.onl
 argon2.online
 bebraver.online
 blink.online
+blueteamlabs.online
 bodyreset.online
 cf-equality.online
 dancewave.online
@@ -701,6 +712,7 @@ nvidia.partners
 stripe.partners
 r.parts
 ducks.party
+megadance.party
 mstdn.party
 ntc.party
 searchengine.party
@@ -905,7 +917,6 @@ mempool.space
 metahub.space
 momonster.space
 nitter.space
-nuvioapp.space
 ocr.space
 oldbytes.space
 pod.space

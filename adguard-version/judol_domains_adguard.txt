@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/judol_domains.md5
 # Syntax: Adguard Domains (including possible subdomains)
-# Number of entries: 41506
+# Number of entries: 41551
 #
 #
 #
@@ -1194,6 +1194,7 @@
 ||80betdr.com^
 ||80bkix1.com^
 ||80srockmusic.com^
+||819ghi.com^
 ||81wawpl.com^
 ||820446.com^
 ||826.nomorgacor.com^
@@ -1431,6 +1432,7 @@
 ||8xbetwt.com^
 ||8xx.golf^
 ||8xx.space^
+||9-3-4-f.com^
 ||9-uu88.com^
 ||9.rtptoto12ceria.pro^
 ||905xslot.com^
@@ -2586,6 +2588,7 @@
 ||agrencogroup.com^
 ||agricultureinhindi.com^
 ||agrifreshmarket.com^
+||agroempaques.com.pe^
 ||agroschurch.com^
 ||ags9.wiki^
 ||ags9a.store^
@@ -3159,6 +3162,7 @@
 ||amcoy.me^
 ||amdapk.com^
 ||amdbetunder.com^
+||americalogistica.com.pe^
 ||americanangler.net^
 ||americanceomag.com^
 ||americaneagleonline.com^
@@ -7271,6 +7275,7 @@
 ||c4ram3nang1.xyz^
 ||c54.uk.net^
 ||c54mobi.com^
+||c5b2k3w7.com^
 ||c8vip.club^
 ||ca014.orca128b.com^
 ||cabananashville.com^
@@ -12262,6 +12267,7 @@
 ||ezkosmetik-contactus.vercel.app^
 ||ezkosmetik.com^
 ||ezmeymagazine.com^
+||eznbach.com^
 ||ezq1s.fortunesedge.org^
 ||ezserver.xyz^
 ||ezshort.me^
@@ -14830,6 +14836,7 @@
 ||habitatwd.org^
 ||hablajapones.org^
 ||hackergorilla.online^
+||hackrule.com^
 ||hacksaw.athena168.online^
 ||hackthefashion.com^
 ||hadesshegemony.com^
@@ -15535,6 +15542,7 @@
 ||hoki178kp.com^
 ||hoki178mbr.vip^
 ||hoki178ts.com^
+||hoki1881go.com^
 ||hoki1881ini.com^
 ||hoki1881sport.com^
 ||hoki188juragan.com^
@@ -15868,6 +15876,7 @@
 ||hub.rtp-slott.info^
 ||hub88.club^
 ||hub88.forum^
+||huberworld.de^
 ||hubet.bar^
 ||hubet.bot^
 ||hubet.lat^
@@ -16066,6 +16075,11 @@
 ||ichs2024.org^
 ||icijob.com^
 ||icirestaurant.com^
+||icl.com.pe^
+||icl.gob.pe^
+||icl.net.pe^
+||icl.org.pe^
+||icl.pe^
 ||iclick.to^
 ||icm88.com^
 ||icmifconference2024.org^
@@ -18293,6 +18307,7 @@
 ||k86bola.info^
 ||k86hk.pro^
 ||k86shio.pro^
+||k88.homes^
 ||k88.zip^
 ||k8s.eu.com^
 ||k9winurl.com^
@@ -20581,6 +20596,11 @@
 ||lfo81ryx.rtpjpmania-slot.com^
 ||lft-maintenance.co.uk^
 ||lg-julebu.com^
+||lg02.online^
+||lg4d.site^
+||lg4d.store^
+||lgbos.design^
+||lgbos.net^
 ||lgdlncevsj.cariepictoto.pro^
 ||lgjulebu.com^
 ||lgo188.club^
@@ -20594,6 +20614,14 @@
 ||lgopro99-buktijepe.my^
 ||lgopro99.click^
 ||lgopro99.pics^
+||lgtoto.pro^
+||lgtoto.us^
+||lgtotodua.com^
+||lgtotoplay.com^
+||lgtotosatu.com^
+||lgtt.online^
+||lgtt168.online^
+||lgtt168.space^
 ||lgttmalam.com^
 ||lgw33b.com^
 ||li-dai.com^
@@ -22597,6 +22625,7 @@
 ||malukutoto8.com^
 ||malukutotogacor.com^
 ||malukutotomaluku.com^
+||mam.pe^
 ||mam2025.org^
 ||mama-guide.com^
 ||mamabet.me^
@@ -25237,6 +25266,7 @@
 ||nk88group.com^
 ||nk88vina.app^
 ||nkc.eu.com^
+||nkcomputer.pe^
 ||nke.uk.com^
 ||nklc.co.uk^
 ||nkle.design^
@@ -26388,6 +26418,7 @@
 ||ottawa-lottery.net^
 ||ottawa-lottery.store^
 ||ottawapools.com^
+||otw-lgtoto.com^
 ||otwbos.net^
 ||otwsakura.site^
 ||otwspokane.com^
@@ -27103,6 +27134,7 @@
 ||parniboo.com^
 ||parokirohkuduslabuanbajo.org^
 ||parpoker.vip^
+||parqs.com.pe^
 ||parrocchiacrocetta.org^
 ||parsgool.live^
 ||partai30479.com^
@@ -27586,6 +27618,7 @@
 ||perforsportwear.com^
 ||perfwars.com^
 ||pergipulang.com^
+||pergola.com.pe^
 ||perihokilink.xyz^
 ||perihokislot.info^
 ||periscopetop.com^
@@ -27596,6 +27629,7 @@
 ||perkumpulanidea.or.id^
 ||permahi.id^
 ||permanen.org^
+||permase.pe^
 ||permata-wheel.us.exp.quest^
 ||permata123id.xyz^
 ||permata123jaya.com^
@@ -28959,6 +28993,8 @@
 ||promo006.com^
 ||promo008.com^
 ||promo010.com^
+||promo024.com^
+||promo041.com^
 ||promo1.penida.bet^
 ||promo138amp.semrush.st^
 ||promo138j.de^
@@ -29045,6 +29081,7 @@
 ||providentstrategy.com^
 ||prowesscorp.com^
 ||proyectocanalejas.com^
+||proyectos.comaser.pe^
 ||proyek88-assets.pics^
 ||proyek88-fast.icu^
 ||proyek88-rtp.fun^
@@ -29501,6 +29538,7 @@
 ||qzskuxotrcof.sbs^
 ||qzz.io^
 ||r-pizza.com^
+||r-z-i-7.com^
 ||r0lletto.com^
 ||r138putih.xyz^
 ||r18av.net^
@@ -33714,6 +33752,7 @@
 ||situsdhx4d.co^
 ||situsedm.com^
 ||situsgacordapurtoto.store^
+||situsgacorhari.mystrikingly.com^
 ||situsgacormangga2bet.online^
 ||situsgurulotto.autos^
 ||situshoki.id^
@@ -34193,6 +34232,7 @@
 ||smashindoorgolf.com^
 ||smashpool.icu^
 ||smastarunanusantara.id^
+||smb.baby^
 ||smeralda888.net^
 ||smhc-nm.org^
 ||smile7uc.store^
@@ -38509,6 +38549,7 @@
 ||usfinancehelp.com^
 ||usgexclusives.com^
 ||ushoptwo.com^
+||usillife.pe^
 ||using.id^
 ||ussblockisland.org^
 ||usu.lol^
@@ -38995,6 +39036,8 @@
 ||vip66.broker^
 ||vip66.soccer^
 ||vip66us.com^
+||vip697c4.com^
+||vip697qx.com^
 ||vip777au.info^
 ||vip777au.me^
 ||vip777ax.com^
@@ -40088,6 +40131,7 @@
 ||wingsovermarquette.com^
 ||wingtogel.com^
 ||winidnbet202.com^
+||winidnbet505.com^
 ||winit2.bet^
 ||winit3.bet^
 ||winjavaslot88.xyz^
@@ -40144,6 +40188,7 @@
 ||winstlercasino.io^
 ||winsunpharm.com^
 ||winsureodds.com^
+||wintana.com.pe^
 ||wintbetmax.online^
 ||wintechvideo.com^
 ||winterbournemusic.com^

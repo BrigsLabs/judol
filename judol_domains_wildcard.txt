@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/judol_domains_wildcard.md5
 # Syntax: Wilcard Domains without Sub Domain & Most Abused TLD List
-# Number of entries: 2049
+# Number of entries: 2053
 # 
 #
 # e28* # too many false positive
@@ -715,6 +715,7 @@
 *leo[0-9]*
 *lexus[0-9]*
 *lgopro[0-9]*
+*lgtoto*
 *libra[0-9]*
 *liga[0-9]*
 *ligahoki[0-9]*
@@ -1499,6 +1500,8 @@ kqbd.*
 ku88*
 kumbang*
 lc88*
+lg4d*
+lgtt*
 linkberkah.*
 llwin*
 lode88*
@@ -1651,6 +1654,7 @@ casa
 cash
 casino
 cc
+cc.cd
 center
 ceo
 cf
