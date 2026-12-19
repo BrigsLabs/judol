@@ -4,7 +4,7 @@
 # Expires: 30 days
 # Last modified: https://github.com/BrigsLabs/judol/cdn_support.md5
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 3992
+# Number of entries: 3994
 # CDNs supporting site (may contains false positive)
 #mr-z01.tm-azurefd.net
 #limited-mbz200-ext-prod.giphy.map.fastly.net
@@ -577,6 +577,7 @@ idn.sgp1.cdn.digitaloceanspaces.com
 idnpopups.s3.ap-southeast-1.amazonaws.com
 idnsp.net # subdom : all subdom list in dead_judol_domains.txt
 idr-ong-huat.s-ed1.cloud.gcore.lu
+ids188rtp.cachefly.net 
 ifr.absolutepay.app
 ifr.ascentpay.net
 iframe-hjerdpe9ewg7g5d4.z01.azurefd.net
@@ -650,6 +651,7 @@ indonesianembassy.de # suspicious
 inds.sgp1.digitaloceanspaces.com
 infini88.network # all subdom list in dead_judol_domains.txt
 infinityteam.sgp1.cdn.digitaloceanspaces.com
+infoindospin188.cachefly.net
 ingest.ingtracer.com
 ios88app.com
 ip104.sgp1.cdn.digitaloceanspaces.com
